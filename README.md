@@ -4,6 +4,8 @@
 
 # Vocabulary
 
+[![Downloads](https://img.shields.io/github/downloads/Natrium11-sudo/vocabulary-android/total?label=Downloads)](https://github.com/Natrium11-sudo/vocabulary-android/releases)
+
 **A calm, gamified vocabulary trainer for Android.**
 
 Build your own word library, organize it into folders, and practice in four
